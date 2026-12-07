@@ -4,6 +4,10 @@
 
 A notebook about the library of every string of a fixed length, and about the fact that a string’s number already is the string. The same device is then applied to a four-pixel picture.
 
+Нидерландская версия — в папке `nl/`: 26 букв, пробел, запятая и точка, грамматика нидерландских фраз. Ноутбук `nl/babilon_library.ipynb`, описание `nl/README.md`.
+
+The Dutch version lives in `nl/`: 26 letters, a space, a comma and a period, and a grammar of Dutch phrases. Notebook: `nl/babilon_library.ipynb`. Notes: `nl/README.md`.
+
 ## Русский
 
 Алфавит фиксирован и упорядочен: 33 строчные русские буквы (ё сразу после е), пробел, запятая и точка. Это 36 знаков. Строка длины 10 — запись числа в системе с основанием 36, слева направо, от старшего разряда к младшему. У каждой строки ровно один номер, у каждого номера ровно одна строка. Номер 0 — `аааааааааа`. Всего адресов
